@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Birthday Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Birthday Reminder</h1>
+
+    <form id="birthdayForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="e.g. John Doe" required />
+
+      <label for="birthdate">Birthdate</label>
+      <input type="date" id="birthdate" required />
+
+      <label for="gift">Gift Idea</label>
+      <input type="text" id="gift" placeholder="e.g. Watch, Book" />
+
+      <label for="note">Personal Note</label>
+      <textarea id="note" placeholder="Write something nice..."></textarea>
+
+      <button type="submit">Add Birthday</button>
+    </form>
+
+    <div id="birthdayList">
+      <h2>Upcoming Birthdays</h2>
+      <ul id="list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
